@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vasili Nanda Venu Gopal — AI & Prompt Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__logo">NVNG</div>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#contact" class="nav__cta">Contact</a></li>
+    </ul>
+    <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <canvas class="hero__canvas" id="particleCanvas"></canvas>
+    <div class="hero__content">
+      <div class="hero__eyebrow">
+        <span class="pulse-dot"></span>
+        Available for opportunities
+      </div>
+      <h1 class="hero__name">Vasili Nanda<br /><span class="hero__name--accent">Venu Gopal</span></h1>
+      <div class="hero__terminal">
+        <span class="terminal__prompt">$ </span>
+        <span class="terminal__text" id="terminalText"></span>
+        <span class="terminal__cursor">▋</span>
+      </div>
+      <p class="hero__sub">
+        AI practitioner and prompt engineer building intelligent systems
+        with LLMs, RAG pipelines, and transformer architectures — focused on 
+        applications that actually work in the real world.
+      </p>
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary">View Projects</a>
+        <a href="mailto:vasilinandavenugopal@gmail.com" class="btn btn--ghost">Get in Touch</a>
+      </div>
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__num">8.96</span>
+          <span class="stat__label">CGPA</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num">3+</span>
+          <span class="stat__label">AI Projects</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num">4+</span>
+          <span class="stat__label">Certifications</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section__grid">
+        <div class="section__label-col">
+          <div class="section__tag">About</div>
+        </div>
+        <div class="section__content-col">
+          <h2 class="section__heading">The intersection of <em>AI, prompts,</em> and execution.</h2>
+          <div class="about__body">
+            <p>
+              I'm pursuing an Integrated M.Tech in Software Engineering at VIT-AP University, Amaravati (2022–2027), 
+              with a CGPA of 8.96. My focus is at the intersection of large language models, prompt engineering, 
+              and real-world AI system design.
+            </p>
+            <p>
+              I don't just use AI tools — I build with them. From fine-tuning transformer models to designing 
+              RAG pipelines from scratch, I'm deeply interested in how prompts and architecture decisions 
+              shape LLM behavior and output quality.
+            </p>
+          </div>
+          <div class="about__edu">
+            <div class="edu-card">
+              <div class="edu-card__year">2022 – 2027</div>
+              <div class="edu-card__body">
+                <div class="edu-card__degree">Integrated M.Tech – Software Engineering</div>
+                <div class="edu-card__school">VIT-AP University, Amaravati</div>
+                <div class="edu-card__badge">CGPA: 8.96</div>
+              </div>
+            </div>
+            <div class="edu-card">
+              <div class="edu-card__year">2020 – 2022</div>
+              <div class="edu-card__body">
+                <div class="edu-card__degree">Intermediate (MPC)</div>
+                <div class="edu-card__school">Ratna Junior College, Hyderabad</div>
+                <div class="edu-card__badge">95.8%</div>
+              </div>
+            </div>
+            <div class="edu-card">
+              <div class="edu-card__year">2019 – 2020</div>
+              <div class="edu-card__body">
+                <div class="edu-card__degree">Matriculation</div>
+                <div class="edu-card__school">St. Joseph's Secondary School, Hyderabad</div>
+                <div class="edu-card__badge">CGPA: 10</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section section--dark" id="projects">
+    <div class="container">
+      <div class="section__grid">
+        <div class="section__label-col">
+          <div class="section__tag">Projects</div>
+        </div>
+        <div class="section__content-col">
+          <h2 class="section__heading">Featured <em>builds.</em></h2>
+          <div class="projects__grid">
+
+            <div class="project-card" data-index="01">
+              <div class="project-card__header">
+                <div class="project-card__index">01</div>
+                <div class="project-card__tags">
+                  <span class="tag">RAG</span>
+                  <span class="tag">LangChain</span>
+                  <span class="tag">ChromaDB</span>
+                  <span class="tag">Streamlit</span>
+                </div>
+              </div>
+              <h3 class="project-card__title">RAGScholar</h3>
+              <p class="project-card__subtitle">AI-Powered PDF Q&A & Summarization</p>
+              <p class="project-card__desc">
+                A full Retrieval-Augmented Generation system enabling users to upload PDFs 
+                and ask natural-language questions. Built with LangChain, ChromaDB, and 
+                MiniLM embeddings for semantic retrieval, with Flan-T5 generating 
+                context-aware answers and summaries.
+              </p>
+              <div class="project-card__tech">
+                <span class="tech-pill">LangChain</span>
+                <span class="tech-pill">ChromaDB</span>
+                <span class="tech-pill">Flan-T5</span>
+                <span class="tech-pill">Sentence Transformers</span>
+                <span class="tech-pill">Streamlit</span>
+              </div>
+            </div>
+
+            <div class="project-card" data-index="02">
+              <div class="project-card__header">
+                <div class="project-card__index">02</div>
+                <div class="project-card__tags">
+                  <span class="tag">NLP</span>
+                  <span class="tag">GenAI</span>
+                  <span class="tag">Fine-tuning</span>
+                </div>
+              </div>
+              <h3 class="project-card__title">CodeT5 Review Gen</h3>
+              <p class="project-card__subtitle">Multilingual Code Review Generation Pipeline</p>
+              <p class="project-card__desc">
+                Fine-tuned a CodeT5 seq2seq transformer to generate natural-language code 
+                review comments from multilingual code diffs. Built full preprocessing, 
+                tokenization, training, and inference pipelines. Evaluated using BLEU, 
+                ROUGE, and semantic similarity metrics.
+              </p>
+              <div class="project-card__tech">
+                <span class="tech-pill">CodeT5</span>
+                <span class="tech-pill">HuggingFace</span>
+                <span class="tech-pill">Beam Search</span>
+                <span class="tech-pill">BLEU/ROUGE</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section__grid">
+        <div class="section__label-col">
+          <div class="section__tag">Skills</div>
+        </div>
+        <div class="section__content-col">
+          <h2 class="section__heading">Tools, frameworks,<br /><em>and systems I work with.</em></h2>
+          <div class="skills__clusters">
+
+            <div class="skill-cluster">
+              <div class="skill-cluster__icon">⚡</div>
+              <h4 class="skill-cluster__name">Prompt Engineering</h4>
+              <ul class="skill-cluster__list">
+                <li>Zero-shot Prompting</li>
+                <li>Few-shot Prompting</li>
+                <li>Chain-of-Thought</li>
+                <li>Role-based Prompting</li>
+                <li>Prompt Optimisation</li>
+              </ul>
+            </div>
+
+            <div class="skill-cluster">
+              <div class="skill-cluster__icon">🧠</div>
+              <h4 class="skill-cluster__name">GenAI & LLM Stack</h4>
+              <ul class="skill-cluster__list">
+                <li>LangChain</li>
+                <li>HuggingFace Models</li>
+                <li>RAG Architecture</li>
+                <li>ChromaDB</li>
+                <li>LLM Integration</li>
+              </ul>
+            </div>
+
+            <div class="skill-cluster">
+              <div class="skill-cluster__icon">🤖</div>
+              <h4 class="skill-cluster__name">AI Assistants</h4>
+              <ul class="skill-cluster__list">
+                <li>ChatGPT</li>
+                <li>Claude</li>
+                <li>Gemini</li>
+                <li>GitHub Copilot</li>
+                <li>Cursor (Basic)</li>
+              </ul>
+            </div>
+
+            <div class="skill-cluster">
+              <div class="skill-cluster__icon">🐍</div>
+              <h4 class="skill-cluster__name">Programming</h4>
+              <ul class="skill-cluster__list">
+                <li>Python</li>
+                <li>Java</li>
+                <li>SQL</li>
+                <li>Pandas / NumPy</li>
+                <li>Matplotlib</li>
+              </ul>
+            </div>
+
+            <div class="skill-cluster">
+              <div class="skill-cluster__icon">📊</div>
+              <h4 class="skill-cluster__name">AI & ML</h4>
+              <ul class="skill-cluster__list">
+                <li>Machine Learning</li>
+                <li>Deep Learning</li>
+                <li>NLP</li>
+                <li>Transformer Models</li>
+                <li>Fine-tuning</li>
+              </ul>
+            </div>
+
+            <div class="skill-cluster">
+              <div class="skill-cluster__icon">🗄️</div>
+              <h4 class="skill-cluster__name">Databases & CS</h4>
+              <ul class="skill-cluster__list">
+                <li>MySQL</li>
+                <li>ChromaDB (Vector)</li>
+                <li>Data Structures</li>
+                <li>DBMS</li>
+                <li>Cloud Computing</li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section section--dark" id="certifications">
+    <div class="container">
+      <div class="section__grid">
+        <div class="section__label-col">
+          <div class="section__tag">Experience</div>
+        </div>
+        <div class="section__content-col">
+          <h2 class="section__heading">Certifications &<br /><em>achievements.</em></h2>
+
+          <div class="experience__block">
+            <div class="exp-card exp-card--featured">
+              <div class="exp-card__left">
+                <div class="exp-card__icon">💼</div>
+              </div>
+              <div class="exp-card__right">
+                <div class="exp-card__meta">Jun – Jul 2024</div>
+                <div class="exp-card__role">Intern Software Developer</div>
+                <div class="exp-card__org">SoftPath Tech Solutions Pvt Ltd</div>
+                <p class="exp-card__desc">
+                  Built responsive dashboards and data management components for a web-based 
+                  financial monitoring platform using HTML, CSS, and JavaScript. Emphasized 
+                  data collection workflows powered by AI tools, digital analytics, and 
+                  Agile-driven problem solving.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="certs__grid">
+            <div class="cert-card">
+              <div class="cert-card__provider">AWS SkillBuilder</div>
+              <div class="cert-card__name">Foundations of Prompt Engineering</div>
+              <div class="cert-card__dot"></div>
+            </div>
+            <div class="cert-card">
+              <div class="cert-card__provider">Oracle Cloud</div>
+              <div class="cert-card__name">OCI 2025 Certified Foundations Associate</div>
+              <div class="cert-card__dot"></div>
+            </div>
+            <div class="cert-card">
+              <div class="cert-card__provider">Oracle Cloud</div>
+              <div class="cert-card__name">OCI 2025 Certified Data Science Professional</div>
+              <div class="cert-card__dot"></div>
+            </div>
+            <div class="cert-card">
+              <div class="cert-card__provider">Oracle</div>
+              <div class="cert-card__name">Autonomous Database Cloud 2025 Professional</div>
+              <div class="cert-card__dot"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section--contact" id="contact">
+    <div class="container">
+      <div class="contact__inner">
+        <div class="section__tag contact__tag">Let's Talk</div>
+        <h2 class="contact__heading">Ready to build<br /><em>something intelligent.</em></h2>
+        <p class="contact__sub">
+          Open to internships, research collaborations, and AI/ML engineering roles. 
+          Let's build something that matters.
+        </p>
+        <div class="contact__links">
+          <a href="mailto:vasilinandavenugopal@gmail.com" class="contact__link">
+            <span class="contact__link-icon">✉</span>
+            vasilinandavenugopal@gmail.com
+          </a>
+          <a href="https://linkedin.com/in/vasili-nanda-venu-gopal" target="_blank" class="contact__link">
+            <span class="contact__link-icon">in</span>
+            linkedin.com/in/vasili-nanda-venu-gopal
+          </a>
+          <a href="https://github.com/Nandavenugopal" target="_blank" class="contact__link">
+            <span class="contact__link-icon">⌥</span>
+            github.com/Nandavenugopal
+          </a>
+          <a href="tel:+919059636850" class="contact__link">
+            <span class="contact__link-icon">☎</span>
+            +91 9059636850
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <span>© 2025 Vasili Nanda Venu Gopal</span>
+        <span>Built with intention.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
